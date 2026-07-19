@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Image Gallery</h1>
+
+<div class="filter-buttons">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('new')">New</button>
+    <button onclick="filterImages('old')">Old</button>
+</div>
+
+<div class="gallery">
+    <img src="images/image1.jpg" class="new" onclick="openImage(0)">
+    <img src="images/image2.jpg" class="new" onclick="openImage(1)">
+    <img src="images/image3.jpg" class="old" onclick="openImage(2)">
+    <img src="images/image4.jpg" class="old" onclick="openImage(3)">
+</div>
+
+<div class="gallery">
+    <img src="images/image5.jpg" class="old" onclick="openImage(0)">
+    <img src="images/image2.jpg" class="new" onclick="openImage(1)">
+    <img src="images/image3.jpg" class="old" onclick="openImage(2)">
+    <img src="images/image1.jpg" class="new" onclick="openImage(3)">
+</div>
+
+<div id="popup" class="popup">
+    <span class="close" onclick="closeImage()">&times;</span>
+
+    <button class="prev" onclick="previousImage()">❮</button>
+
+    <img id="popupImage">
+
+    <button class="next" onclick="nextImage()">❯</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
